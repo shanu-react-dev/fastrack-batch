@@ -1,0 +1,31 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+h1 {
+  background-color: rebeccapurple;
+}
+body {
+  height: 100vh;
+  background-color: lightblue;
+  background: linear-gradient(to left, lightblue, navy);
+  background: linear-gradient(to right, lightblue, navy);
+  background: linear-gradient(to bottom, lightblue, navy);
+  background: linear-gradient(to top, lightblue, navy);
+  background: linear-gradient(90deg, lightblue, navy);
+  background: linear-gradient(140deg, lightblue, orange);
+  background: linear-gradient(140deg, lightblue, orange 80%);
+
+  background-image: url("https://wallpapercave.com/wp/wp10777362.jpg");
+  background-size: auto;
+  background-size: cover;
+  background-size: contain;
+  /* background-repeat: no-repeat; */
+  background-size: 100px 100px;
+  background-size: 100%;
+  background-repeat: repeat-x;
+  background-repeat: repeat-y;
+  /* background-position: fixed; */
+}

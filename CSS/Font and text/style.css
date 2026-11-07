@@ -1,0 +1,42 @@
+@import url("https://fonts.googleapis.com/css2?family=Black+Ops+One&display=swap");
+h1 {
+  color: blue;
+  font-weight: 1000;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  font-family: "Franklin Gothic Medium", "Arial Narrow", Arial, sans-serif;
+  font-size: 20px;
+  text-align: center;
+  text-align: right;
+  text-align: left;
+  text-align: start;
+  text-align: end;
+  text-decoration: none;
+  text-decoration: underline;
+  text-decoration: underline dashed;
+  text-decoration: underline dotted;
+  text-decoration: underline solid yellow 20px;
+  text-decoration: line-through;
+  text-decoration: overline;
+  text-transform: capitalize;
+  text-transform: lowercase;
+  text-transform: uppercase;
+  text-shadow: -20px 20px 10px red;
+  font-style: italic;
+  /* font-variant: small-caps; */
+  font-family: "Black Ops One", system-ui;
+}
+
+p {
+  /* text-align: center; */
+  /* width: 50%; */
+  text-indent: 200px;
+  text-align: justify;
+}
+
+pre {
+  width: 20%;
+  height: 40px;
+  background-color: lightblue;
+  /* text-overflow: ellipsis; */
+  overflow: hidden;
+}

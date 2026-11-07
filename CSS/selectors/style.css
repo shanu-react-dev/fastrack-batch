@@ -1,0 +1,74 @@
+/* [type] {
+  background-color: red;
+}
+ */
+[type="text"] {
+  color: red;
+}
+
+[type="password"] {
+  color: #ffa500;
+}
+
+/*Pseudo Class*/
+/*Changes the state of an element based on user actions*/
+
+[type="text"]:hover {
+  color: yellow;
+  background-color: red;
+}
+
+[type="email"]:active {
+  color: blue;
+}
+
+[type="password"]:focus {
+  color: lightcoral;
+}
+
+li:first-child {
+  color: lightgreen;
+}
+li:last-child {
+  color: blueviolet;
+}
+li:nth-child(2) {
+  color: navy;
+}
+
+li:nth-child(even) {
+  color: chocolate;
+}
+li:nth-child(odd) {
+  color: lightseagreen;
+}
+
+/* Pseudo Element selector */
+/* Selects the specific part of an element */
+
+p::first-letter {
+  font-size: 100px;
+  color: red;
+}
+
+p::first-line {
+  font-size: 20px;
+  color: green;
+}
+
+li::marker {
+  content: "❌";
+}
+
+li::after {
+  content: "!@#$%";
+}
+
+li::before {
+  content: "#$";
+}
+
+p::selection {
+  color: #ffa500;
+  background-color: lightgrey;
+}

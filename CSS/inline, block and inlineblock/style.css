@@ -1,0 +1,37 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+h1 {
+  background-color: lightblue;
+  /* display: inline; */
+  height: 200px;
+  width: 500px;
+  padding: 40px;
+  margin: 50px;
+}
+
+span {
+  /* background-color: red; */
+  /* display: block; */
+  height: 200px;
+  width: 100%;
+  margin: 100px;
+  padding: 20px;
+  /* margin-top: 200px; */
+}
+
+a {
+  background-color: lightseagreen;
+  color: lightgreen;
+  margin: 100px;
+}
+
+img {
+  height: 200px;
+  width: 180px;
+  /* display: none; */
+  /* visibility: hidden; */
+}

@@ -1,0 +1,68 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+body {
+  height: 100vh;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(#2c2c2c00, #f1ae5d69);
+}
+
+body > main {
+  height: 320px;
+  width: 400px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  /* background-color: lightblue; */
+  border: 2px solid navy;
+  box-shadow: 10px 10px 1px navy;
+}
+main > form {
+  height: 70%;
+  width: 80%;
+  /* border: 2px solid blue; */
+  padding: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: start;
+  gap: 10px;
+  flex-direction: column;
+}
+
+form > label {
+  width: 100%;
+  font-weight: 600;
+  color: navy;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+form > input {
+  width: 100%;
+  padding: 10px;
+  color: navy;
+  outline: none;
+  background: transparent;
+  border: 2px solid navy;
+}
+
+[type="submit"] {
+  background-color: navy;
+  color: #fff;
+  border: navy 2px solid;
+  font-weight: 600;
+  font-size: 17px;
+  border-radius: 8px;
+  transition: all 0.7s;
+  cursor: pointer;
+}
+[type="submit"]:hover {
+  background: transparent;
+  color: navy;
+}
